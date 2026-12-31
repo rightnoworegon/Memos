@@ -1,0 +1,18 @@
+# Node / Electron
+node_modules/
+dist/
+*.exe
+
+# Android / Capacitor
+android/app/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+
+# Ubuntu Touch / general build output
+build/
+*.click
+*.snap
+*.deb
+.DS_Store
